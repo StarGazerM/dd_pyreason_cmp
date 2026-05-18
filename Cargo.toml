@@ -1,0 +1,20 @@
+[package]
+name = "dd_pyreason_cmp"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "popular_timedata"
+path = "src/popular_timedata.rs"
+
+[[bin]]
+name = "popular_ddtime"
+path = "src/popular_ddtime.rs"
+
+[dependencies]
+differential-dataflow = { path = "/home/stargazermiao/workspace/differential-dataflow/differential-dataflow" }
+timely = "0.25"
+columnar = "0.11"
+
+[profile.release]
+opt-level = 3
