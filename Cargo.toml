@@ -3,13 +3,11 @@ name = "dd_pyreason_cmp"
 version = "0.1.0"
 edition = "2021"
 
-[[bin]]
-name = "popular_timedata"
-path = "src/popular_timedata.rs"
+[lib]
+name = "dd_pyreason_cmp"
+path = "src/lib.rs"
 
-[[bin]]
-name = "popular_ddtime"
-path = "src/popular_ddtime.rs"
+# Auto-discovery picks up src/bin/*.rs as binaries.
 
 [dependencies]
 differential-dataflow = { path = "/home/stargazermiao/workspace/differential-dataflow/differential-dataflow" }

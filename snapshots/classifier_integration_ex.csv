@@ -1,0 +1,6 @@
+kind,t,c1,c2,predicate,lower,upper
+node,0,AccountA,,requires_investigation,1.0,1.0
+node,0,AccountA,,suspicious_location,1.0,1.0
+node,0,AccountB,,requires_investigation,1.0,1.0
+node,0,AccountC,,requires_investigation,1.0,1.0
+node,0,fraud_detector,,fraud,1.0,1.0

@@ -1,0 +1,6 @@
+kind,t,c1,c2,predicate,lower,upper
+edge,0,cb_1,cb_2,stepFrom,1.0,1.0
+edge,1,cb_1,cb_2,stepFrom,1.0,1.0
+node,0,cb_1,,hackerControl,1.0,1.0
+node,1,cb_2,,future,1.0,1.0
+node,1,cb_2,,inconsistent,1.0,1.0

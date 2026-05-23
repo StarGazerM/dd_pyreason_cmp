@@ -1,0 +1,7 @@
+kind,t,c1,c2,predicate,lower,upper
+node,0,Mary,,popular,1.0,1.0
+node,1,Justin,,popular,1.0,1.0
+node,1,Mary,,popular,1.0,1.0
+node,2,John,,popular,1.0,1.0
+node,2,Justin,,popular,1.0,1.0
+node,2,Mary,,popular,1.0,1.0

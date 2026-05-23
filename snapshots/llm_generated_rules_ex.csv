@@ -1,0 +1,4 @@
+kind,t,c1,c2,predicate,lower,upper
+edge,0,alice,math_dept,student_in_dept,1.0,1.0
+edge,0,bob,math_dept,student_in_dept,1.0,1.0
+edge,0,mary,cs_dept,student_in_dept,1.0,1.0

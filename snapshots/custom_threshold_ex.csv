@@ -1,0 +1,16 @@
+kind,t,c1,c2,predicate,lower,upper
+node,0,Justin,,Viewed,1.0,1.0
+node,0,Zach,,Viewed,1.0,1.0
+node,1,Justin,,Viewed,1.0,1.0
+node,1,Michelle,,Viewed,1.0,1.0
+node,1,Zach,,Viewed,1.0,1.0
+node,2,Amy,,Viewed,1.0,1.0
+node,2,Justin,,Viewed,1.0,1.0
+node,2,Michelle,,Viewed,1.0,1.0
+node,2,TextMessage,,ViewedByAll,1.0,1.0
+node,2,Zach,,Viewed,1.0,1.0
+node,3,Amy,,Viewed,1.0,1.0
+node,3,Justin,,Viewed,1.0,1.0
+node,3,Michelle,,Viewed,1.0,1.0
+node,3,TextMessage,,ViewedByAll,1.0,1.0
+node,3,Zach,,Viewed,1.0,1.0
